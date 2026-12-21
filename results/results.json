@@ -1,0 +1,621 @@
+{
+  "data": "7041 trading days, 1998-12-22 to 2026-12-18\nrows dropped (not all tickers trading): 0\nsingle-day gaps forward-filled: 0\ndaily moves over 20% flagged for review: 1\n  XLE 2020-03-09 -20.1%",
+  "n_trials": 36,
+  "families": {
+    "Momentum": {
+      "selected": "CrossSectionalMomentum(lookback=126,skip=21,top_n=3,long_short=False)",
+      "full_dev": {
+        "CAGR": 0.0816834251881089,
+        "Vol": 0.17756024549253532,
+        "Sharpe": 0.441403970764092,
+        "Sortino": 0.6171100641778761,
+        "MaxDD": -0.4611524076682355,
+        "Skew": -0.17280384333128693,
+        "ExKurt": 4.9425619181017995,
+        "IR vs bench": 0.0631033373387239,
+        "Turnover/yr": 7.185997713141609,
+        "IR 95% CI": [
+          -0.31173161947981975,
+          0.4499163403634155
+        ]
+      },
+      "walk_forward": {
+        "CAGR": 0.08405913652078545,
+        "Vol": 0.17997244244107446,
+        "Sharpe": 0.4684828854818198,
+        "Sortino": 0.6453523355082085,
+        "MaxDD": -0.47891861766113375,
+        "Skew": -0.3861551851070267,
+        "ExKurt": 9.58088284836088,
+        "IR vs bench": -0.1043541656457722,
+        "IR 95% CI": [
+          -0.4997557802972877,
+          0.3138210797163977
+        ]
+      },
+      "walk_forward_selections": [
+        {
+          "test_year": 2004,
+          "selected": "CrossSectionalMomentum(lookback=126,skip=21,top_n=4,long_short=False)",
+          "IS Sharpe": 0.18697915655287609,
+          "OOS Sharpe": 0.9951184044747122
+        },
+        {
+          "test_year": 2005,
+          "selected": "CrossSectionalMomentum(lookback=126,skip=21,top_n=4,long_short=False)",
+          "IS Sharpe": 0.29037472463125835,
+          "OOS Sharpe": 0.5496624277098686
+        },
+        {
+          "test_year": 2006,
+          "selected": "CrossSectionalMomentum(lookback=126,skip=21,top_n=3,long_short=False)",
+          "IS Sharpe": 0.3297623763868689,
+          "OOS Sharpe": 0.36024659893556543
+        },
+        {
+          "test_year": 2007,
+          "selected": "CrossSectionalMomentum(lookback=126,skip=21,top_n=3,long_short=False)",
+          "IS Sharpe": 0.3317483430407053,
+          "OOS Sharpe": 0.46153240386160216
+        },
+        {
+          "test_year": 2008,
+          "selected": "CrossSectionalMomentum(lookback=252,skip=21,top_n=2,long_short=False)",
+          "IS Sharpe": 0.36764758254096747,
+          "OOS Sharpe": -0.7234262743971189
+        },
+        {
+          "test_year": 2009,
+          "selected": "CrossSectionalMomentum(lookback=252,skip=21,top_n=2,long_short=False)",
+          "IS Sharpe": 0.15202637063894112,
+          "OOS Sharpe": 1.2983635686200463
+        },
+        {
+          "test_year": 2010,
+          "selected": "CrossSectionalMomentum(lookback=252,skip=21,top_n=2,long_short=False)",
+          "IS Sharpe": 0.24313779349965747,
+          "OOS Sharpe": 0.6781200531686145
+        },
+        {
+          "test_year": 2011,
+          "selected": "CrossSectionalMomentum(lookback=252,skip=21,top_n=2,long_short=False)",
+          "IS Sharpe": 0.28206012905157296,
+          "OOS Sharpe": 0.1600801721520516
+        },
+        {
+          "test_year": 2012,
+          "selected": "CrossSectionalMomentum(lookback=252,skip=21,top_n=2,long_short=False)",
+          "IS Sharpe": 0.27067797999313886,
+          "OOS Sharpe": 0.3118029778512179
+        },
+        {
+          "test_year": 2013,
+          "selected": "CrossSectionalMomentum(lookback=126,skip=21,top_n=4,long_short=False)",
+          "IS Sharpe": 0.27096616065531726,
+          "OOS Sharpe": 2.6148119609168425
+        },
+        {
+          "test_year": 2014,
+          "selected": "CrossSectionalMomentum(lookback=189,skip=21,top_n=4,long_short=False)",
+          "IS Sharpe": 0.38344110104010654,
+          "OOS Sharpe": 0.9790007030235492
+        },
+        {
+          "test_year": 2015,
+          "selected": "CrossSectionalMomentum(lookback=189,skip=21,top_n=4,long_short=False)",
+          "IS Sharpe": 0.40662700443364214,
+          "OOS Sharpe": 0.375736669265194
+        },
+        {
+          "test_year": 2016,
+          "selected": "CrossSectionalMomentum(lookback=189,skip=21,top_n=4,long_short=False)",
+          "IS Sharpe": 0.40461633871692504,
+          "OOS Sharpe": 0.9015616223931779
+        },
+        {
+          "test_year": 2017,
+          "selected": "CrossSectionalMomentum(lookback=189,skip=21,top_n=4,long_short=False)",
+          "IS Sharpe": 0.4225728672088974,
+          "OOS Sharpe": 1.5627226916976058
+        },
+        {
+          "test_year": 2018,
+          "selected": "CrossSectionalMomentum(lookback=189,skip=21,top_n=4,long_short=False)",
+          "IS Sharpe": 0.448899604029728,
+          "OOS Sharpe": -0.4599009282932425
+        },
+        {
+          "test_year": 2019,
+          "selected": "CrossSectionalMomentum(lookback=126,skip=21,top_n=3,long_short=False)",
+          "IS Sharpe": 0.4026642656168075,
+          "OOS Sharpe": 1.6210294624480779
+        }
+      ],
+      "psr_active_vs_0": 0.6110024039425006,
+      "expected_max_active_sr_ann": 0.2317148124817385,
+      "deflated_sharpe_active": 0.22562851012172225,
+      "break_even_cost_bp": 11.978899966925383,
+      "cost_sweep": {
+        "0": {
+          "Sharpe": 0.46226048378271595,
+          "IR vs EW": 0.1083713385718414
+        },
+        "2": {
+          "Sharpe": 0.4539203187143032,
+          "IR vs EW": 0.09026126729556018
+        },
+        "5": {
+          "Sharpe": 0.441403970764092,
+          "IR vs EW": 0.0631033373387239
+        },
+        "10": {
+          "Sharpe": 0.42052904895859333,
+          "IR vs EW": 0.01787885294614095
+        },
+        "20": {
+          "Sharpe": 0.3787384376775522,
+          "IR vs EW": -0.0722937789343183
+        },
+        "30": {
+          "Sharpe": 0.33691757658216576,
+          "IR vs EW": -0.1618598260376359
+        },
+        "50": {
+          "Sharpe": 0.2533004393430597,
+          "IR vs EW": -0.3380832724014044
+        }
+      },
+      "exec_lag": {
+        "0": {
+          "Sharpe": 0.4641529276499479,
+          "IR vs EW": 0.1094489979951351
+        },
+        "1": {
+          "Sharpe": 0.441403970764092,
+          "IR vs EW": 0.0631033373387239
+        },
+        "2": {
+          "Sharpe": 0.42347167524106516,
+          "IR vs EW": 0.024127131603619064
+        }
+      },
+      "regimes": {
+        "1999-2002 dot-com bust": {
+          "IR vs EW": 0.4268267801130033,
+          "Active ret (ann.)": 0.046321378442711524
+        },
+        "2003-2007 expansion": {
+          "IR vs EW": 0.1379684974136314,
+          "Active ret (ann.)": 0.008717482947956011
+        },
+        "2008-2009 GFC": {
+          "IR vs EW": -0.14794508427826178,
+          "Active ret (ann.)": -0.02222720528819828
+        },
+        "2010-2019 bull market": {
+          "IR vs EW": -0.06195089357227028,
+          "Active ret (ann.)": -0.0035516905750661814
+        }
+      },
+      "factor_excess_on_market": {
+        "alpha (ann.)": {
+          "coef": 0.0288,
+          "t": 1.5861,
+          "se": 0.0182
+        },
+        "Market (SPY - rf)": {
+          "coef": 0.8113,
+          "t": 45.9916,
+          "se": 0.0176
+        }
+      },
+      "factor_active_on_market": {
+        "alpha (ann.)": {
+          "coef": 0.0109,
+          "t": 0.6525,
+          "se": 0.0168
+        },
+        "Market (SPY - rf)": {
+          "coef": -0.0947,
+          "t": -5.9786,
+          "se": 0.0158
+        }
+      },
+      "holdout_walk_forward_selections": [
+        {
+          "test_year": 2020,
+          "selected": "CrossSectionalMomentum(lookback=126,skip=21,top_n=3,long_short=False)",
+          "IS Sharpe": 0.441403970764092,
+          "OOS Sharpe": 0.6141157272576603
+        },
+        {
+          "test_year": 2021,
+          "selected": "CrossSectionalMomentum(lookback=126,skip=21,top_n=3,long_short=False)",
+          "IS Sharpe": 0.44814537549357913,
+          "OOS Sharpe": 1.215880511815949
+        },
+        {
+          "test_year": 2022,
+          "selected": "CrossSectionalMomentum(lookback=189,skip=21,top_n=4,long_short=False)",
+          "IS Sharpe": 0.48959286885381875,
+          "OOS Sharpe": 0.17230250399786048
+        },
+        {
+          "test_year": 2023,
+          "selected": "CrossSectionalMomentum(lookback=189,skip=21,top_n=4,long_short=False)",
+          "IS Sharpe": 0.47544632361823486,
+          "OOS Sharpe": 0.09658333347595183
+        },
+        {
+          "test_year": 2024,
+          "selected": "CrossSectionalMomentum(lookback=189,skip=21,top_n=4,long_short=False)",
+          "IS Sharpe": 0.4628461369253622,
+          "OOS Sharpe": 0.7649401500285845
+        },
+        {
+          "test_year": 2025,
+          "selected": "CrossSectionalMomentum(lookback=189,skip=21,top_n=4,long_short=False)",
+          "IS Sharpe": 0.469772789851086,
+          "OOS Sharpe": 0.6454265268740808
+        },
+        {
+          "test_year": 2026,
+          "selected": "CrossSectionalMomentum(lookback=252,skip=21,top_n=3,long_short=False)",
+          "IS Sharpe": 0.477697699286483,
+          "OOS Sharpe": 1.270756626899932
+        }
+      ]
+    },
+    "Reversal": {
+      "selected": "ShortTermReversal(lookback=10,top_n=4,long_short=False)",
+      "full_dev": {
+        "CAGR": 0.08705805202169459,
+        "Vol": 0.20055960325430452,
+        "Sharpe": 0.4371494508836693,
+        "Sortino": 0.6244164629156697,
+        "MaxDD": -0.45653402646466945,
+        "Skew": -0.01555950611025827,
+        "ExKurt": 10.339276533341337,
+        "IR vs bench": 0.21813272540692225,
+        "Turnover/yr": 40.83551185023273,
+        "IR 95% CI": [
+          -0.18348986991697067,
+          0.5812334829637688
+        ]
+      },
+      "walk_forward": {
+        "CAGR": 0.059632828137571314,
+        "Vol": 0.21014880809630276,
+        "Sharpe": 0.32057662945085325,
+        "Sortino": 0.4543573392747339,
+        "MaxDD": -0.512087744820102,
+        "Skew": 0.04148009986982352,
+        "ExKurt": 14.148017002266027,
+        "IR vs bench": -0.26103918831778905,
+        "IR 95% CI": [
+          -0.6808030217182927,
+          0.14355959228710322
+        ]
+      },
+      "walk_forward_selections": [
+        {
+          "test_year": 2004,
+          "selected": "ShortTermReversal(lookback=5,top_n=2,long_short=False)",
+          "IS Sharpe": 0.7591989921369062,
+          "OOS Sharpe": 0.4445745213693659
+        },
+        {
+          "test_year": 2005,
+          "selected": "ShortTermReversal(lookback=5,top_n=2,long_short=False)",
+          "IS Sharpe": 0.7069235481658007,
+          "OOS Sharpe": -0.3349285255134399
+        },
+        {
+          "test_year": 2006,
+          "selected": "ShortTermReversal(lookback=5,top_n=2,long_short=False)",
+          "IS Sharpe": 0.5878233663461356,
+          "OOS Sharpe": -0.08038056634958317
+        },
+        {
+          "test_year": 2007,
+          "selected": "ShortTermReversal(lookback=5,top_n=2,long_short=False)",
+          "IS Sharpe": 0.5195172334174775,
+          "OOS Sharpe": 0.5434179388230926
+        },
+        {
+          "test_year": 2008,
+          "selected": "ShortTermReversal(lookback=5,top_n=2,long_short=False)",
+          "IS Sharpe": 0.5214947935022063,
+          "OOS Sharpe": -0.40647426461898917
+        },
+        {
+          "test_year": 2009,
+          "selected": "ShortTermReversal(lookback=5,top_n=2,long_short=False)",
+          "IS Sharpe": 0.3020344843647513,
+          "OOS Sharpe": 0.7892319533723697
+        },
+        {
+          "test_year": 2010,
+          "selected": "ShortTermReversal(lookback=5,top_n=2,long_short=False)",
+          "IS Sharpe": 0.3617332942356939,
+          "OOS Sharpe": 0.7458127060005454
+        },
+        {
+          "test_year": 2011,
+          "selected": "ShortTermReversal(lookback=5,top_n=2,long_short=False)",
+          "IS Sharpe": 0.3871786852433665,
+          "OOS Sharpe": 0.20921762272764607
+        },
+        {
+          "test_year": 2012,
+          "selected": "ShortTermReversal(lookback=5,top_n=2,long_short=False)",
+          "IS Sharpe": 0.37206513738319985,
+          "OOS Sharpe": 0.8602512332244844
+        },
+        {
+          "test_year": 2013,
+          "selected": "ShortTermReversal(lookback=5,top_n=2,long_short=False)",
+          "IS Sharpe": 0.38956871652445785,
+          "OOS Sharpe": 1.7669055387573962
+        },
+        {
+          "test_year": 2014,
+          "selected": "ShortTermReversal(lookback=5,top_n=2,long_short=False)",
+          "IS Sharpe": 0.43431312051986015,
+          "OOS Sharpe": 0.8776408224769069
+        },
+        {
+          "test_year": 2015,
+          "selected": "ShortTermReversal(lookback=5,top_n=2,long_short=False)",
+          "IS Sharpe": 0.4483751052873463,
+          "OOS Sharpe": -0.6563836184216766
+        },
+        {
+          "test_year": 2016,
+          "selected": "ShortTermReversal(lookback=5,top_n=2,long_short=False)",
+          "IS Sharpe": 0.39365375497793675,
+          "OOS Sharpe": -0.051691781476130336
+        },
+        {
+          "test_year": 2017,
+          "selected": "ShortTermReversal(lookback=10,top_n=4,long_short=False)",
+          "IS Sharpe": 0.381227313004591,
+          "OOS Sharpe": 2.4404185284655786
+        },
+        {
+          "test_year": 2018,
+          "selected": "ShortTermReversal(lookback=10,top_n=4,long_short=False)",
+          "IS Sharpe": 0.4209815979341596,
+          "OOS Sharpe": -0.27073208731757004
+        },
+        {
+          "test_year": 2019,
+          "selected": "ShortTermReversal(lookback=10,top_n=4,long_short=False)",
+          "IS Sharpe": 0.3910137198553496,
+          "OOS Sharpe": 1.8620031184821169
+        }
+      ],
+      "psr_active_vs_0": 0.8369027271486186,
+      "expected_max_active_sr_ann": 0.2317148124817385,
+      "deflated_sharpe_active": 0.4756268428368889,
+      "break_even_cost_bp": 8.53035943582654,
+      "cost_sweep": {
+        "0": {
+          "Sharpe": 0.5390502401696409,
+          "IR vs EW": 0.5271581777972311
+        },
+        "2": {
+          "Sharpe": 0.4983094713618958,
+          "IR vs EW": 0.40362976330808936
+        },
+        "5": {
+          "Sharpe": 0.4371494508836693,
+          "IR vs EW": 0.21813272540692225
+        },
+        "10": {
+          "Sharpe": 0.3351202187520224,
+          "IR vs EW": -0.09061508837486282
+        },
+        "20": {
+          "Sharpe": 0.13093555811432916,
+          "IR vs EW": -0.7002340821933468
+        },
+        "30": {
+          "Sharpe": -0.07298563675422964,
+          "IR vs EW": -1.288550959517279
+        },
+        "50": {
+          "Sharpe": -0.47799574521634663,
+          "IR vs EW": -2.3611919334143034
+        }
+      },
+      "exec_lag": {
+        "0": {
+          "Sharpe": 0.4775860055434122,
+          "IR vs EW": 0.348168695037031
+        },
+        "1": {
+          "Sharpe": 0.4371494508836693,
+          "IR vs EW": 0.21813272540692225
+        },
+        "2": {
+          "Sharpe": 0.37635932680337086,
+          "IR vs EW": 0.035894340525293195
+        }
+      },
+      "regimes": {
+        "1999-2002 dot-com bust": {
+          "IR vs EW": 1.1384011046540508,
+          "Active ret (ann.)": 0.11713115634453437
+        },
+        "2003-2007 expansion": {
+          "IR vs EW": -0.7721373790595678,
+          "Active ret (ann.)": -0.0358238414289915
+        },
+        "2008-2009 GFC": {
+          "IR vs EW": 0.7376332578032953,
+          "Active ret (ann.)": 0.08190231205134263
+        },
+        "2010-2019 bull market": {
+          "IR vs EW": -0.10921669061919206,
+          "Active ret (ann.)": -0.004922871584244604
+        }
+      },
+      "factor_excess_on_market": {
+        "alpha (ann.)": {
+          "coef": 0.0283,
+          "t": 1.7904,
+          "se": 0.0158
+        },
+        "Market (SPY - rf)": {
+          "coef": 0.9718,
+          "t": 74.9464,
+          "se": 0.013
+        }
+      },
+      "factor_active_on_market": {
+        "alpha (ann.)": {
+          "coef": 0.0104,
+          "t": 0.783,
+          "se": 0.0133
+        },
+        "Market (SPY - rf)": {
+          "coef": 0.0658,
+          "t": 5.2338,
+          "se": 0.0126
+        }
+      },
+      "holdout_walk_forward_selections": [
+        {
+          "test_year": 2020,
+          "selected": "ShortTermReversal(lookback=10,top_n=4,long_short=False)",
+          "IS Sharpe": 0.4371494508836693,
+          "OOS Sharpe": -0.0014728524768708251
+        },
+        {
+          "test_year": 2021,
+          "selected": "ShortTermReversal(lookback=10,top_n=4,long_short=False)",
+          "IS Sharpe": 0.39207112439724384,
+          "OOS Sharpe": 1.6111938739102605
+        },
+        {
+          "test_year": 2022,
+          "selected": "ShortTermReversal(lookback=10,top_n=4,long_short=False)",
+          "IS Sharpe": 0.4300009395559341,
+          "OOS Sharpe": -0.2968725995418709
+        },
+        {
+          "test_year": 2023,
+          "selected": "ShortTermReversal(lookback=10,top_n=4,long_short=False)",
+          "IS Sharpe": 0.3937071038410789,
+          "OOS Sharpe": 0.4605650841607974
+        },
+        {
+          "test_year": 2024,
+          "selected": "ShortTermReversal(lookback=10,top_n=4,long_short=False)",
+          "IS Sharpe": 0.3944245639930219,
+          "OOS Sharpe": 0.7702477621904675
+        },
+        {
+          "test_year": 2025,
+          "selected": "ShortTermReversal(lookback=10,top_n=4,long_short=False)",
+          "IS Sharpe": 0.402505176402988,
+          "OOS Sharpe": 0.8479739374906623
+        },
+        {
+          "test_year": 2026,
+          "selected": "ShortTermReversal(lookback=10,top_n=4,long_short=False)",
+          "IS Sharpe": 0.4173142557595713,
+          "OOS Sharpe": -0.21535146375303163
+        }
+      ]
+    }
+  },
+  "reality_check_p_all_trials": 0.779,
+  "holdout": {
+    "Equal weight (benchmark)": {
+      "CAGR": 0.12460627409771541,
+      "Vol": 0.18876957974624556,
+      "Sharpe": 0.567993127344278,
+      "Sortino": 0.793859871399335,
+      "MaxDD": -0.36723275254541043,
+      "Skew": -0.4986819126501052,
+      "ExKurt": 17.56549203259303,
+      "IR vs bench": NaN,
+      "IR 95% CI": [
+        NaN,
+        NaN
+      ]
+    },
+    "SPY": {
+      "CAGR": 0.13821916588154926,
+      "Vol": 0.20152031956324173,
+      "Sharpe": 0.6040146435844491,
+      "Sortino": 0.8500823570598071,
+      "MaxDD": -0.33717300006666195,
+      "Skew": -0.24908325273794188,
+      "ExKurt": 12.848917079939312,
+      "IR vs bench": 0.2134588204414153,
+      "IR 95% CI": [
+        -0.5123584326004633,
+        0.9402513602406724
+      ]
+    },
+    "Momentum: CrossSectionalMomentum(lookback=126,skip=21,top_n=3,long_short=False)": {
+      "CAGR": 0.07397143648444326,
+      "Vol": 0.20681214570617243,
+      "Sharpe": 0.3127911148083266,
+      "Sortino": 0.43496482293656225,
+      "MaxDD": -0.34042781745679684,
+      "Skew": -0.28778098435438715,
+      "ExKurt": 14.151522889674485,
+      "IR vs bench": -0.48608381287289354,
+      "IR 95% CI": [
+        -1.1481262886464,
+        0.23263377804414773
+      ]
+    },
+    "Momentum: walk-forward": {
+      "CAGR": 0.14285053229831046,
+      "Vol": 0.20156208875331083,
+      "Sharpe": 0.6240879865798055,
+      "Sortino": 0.8792090899755909,
+      "MaxDD": -0.34042781745679684,
+      "Skew": -0.2897331732186983,
+      "ExKurt": 14.797372102070359,
+      "IR vs bench": 0.2351200879520536,
+      "IR 95% CI": [
+        -0.4222470251448207,
+        0.9173585426953424
+      ]
+    },
+    "Reversal: ShortTermReversal(lookback=10,top_n=4,long_short=False)": {
+      "CAGR": 0.07206566876805875,
+      "Vol": 0.2124493085904933,
+      "Sharpe": 0.30213940063729267,
+      "Sortino": 0.41488488025497483,
+      "MaxDD": -0.4201776685568679,
+      "Skew": -0.6353532129702811,
+      "ExKurt": 19.760985028292,
+      "IR vs bench": -0.5742879617338529,
+      "IR 95% CI": [
+        -1.1609502836087817,
+        0.08326131098941873
+      ]
+    },
+    "Reversal: walk-forward": {
+      "CAGR": 0.07206566876805875,
+      "Vol": 0.2124493085904933,
+      "Sharpe": 0.30213940063729267,
+      "Sortino": 0.41488488025497483,
+      "MaxDD": -0.4201776685568679,
+      "Skew": -0.6353532129702811,
+      "ExKurt": 19.760985028292,
+      "IR vs bench": -0.5742879617338529,
+      "IR 95% CI": [
+        -1.1609502836087817,
+        0.08326131098941873
+      ]
+    }
+  }
+}

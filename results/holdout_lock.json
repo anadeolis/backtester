@@ -1,0 +1,19 @@
+{
+  "opened_utc": "2026-12-18T20:46:32.670981+00:00",
+  "digest": "05bda8870b50db14",
+  "decision": {
+    "Momentum": {
+      "fixed_config": "CrossSectionalMomentum(lookback=126,skip=21,top_n=3,long_short=False)",
+      "walk_forward": "expanding, yearly, max IS Sharpe"
+    },
+    "Reversal": {
+      "fixed_config": "ShortTermReversal(lookback=10,top_n=4,long_short=False)",
+      "walk_forward": "expanding, yearly, max IS Sharpe"
+    },
+    "holdout": [
+      "2020-01-01",
+      "2026-12-17"
+    ],
+    "cost_bps": 5.0
+  }
+}
